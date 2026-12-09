@@ -15,4 +15,18 @@ Trabajo con **React, Next.js, TypeScript y JavaScript**; **Electron, Python, Fas
 - **[ARCH Console](https://github.com/alejobringas/arch-console)** — Interfaz para juegos de PC y host con WebSocket. Electron, React y TypeScript. Prototipo; streaming entre dispositivos pendiente de validación.
 - **[ARCH Void](https://github.com/alejobringas/arch-void)** — Experimento WebGL con una membrana 3D controlada por gestos. TypeScript, Three.js y MediaPipe.
 
-[Portfolio](https://alejobringasdev.netlify.app/) · [Código del portfolio](https://github.com/alejobringas/PortfolioAlejo.) · [Contacto](mailto:alejobringas1@gmail.com)
+## Proyectos recientes
+
+| Proyecto | Área | Estado |
+| --- | --- | --- |
+| [FORMA](proyectos/forma.md) | fitness y nutrición | aplicación web |
+| [Galería privada · ALEJO—B](proyectos/galeria-privada.md) | fotografía y entregas | galerías públicas |
+| [DOJO · Cuyanos BJJ](proyectos/dojo.md) | gestión de academias | demo con datos de ejemplo |
+| [Arbolado](proyectos/arbolado.md) | dictámenes técnicos | demo web |
+| [AQUA](proyectos/aqua.md) | hackeando la minería | prototipo |
+| [AgroOps](proyectos/agroops.md) | operaciones de campo y planta | prototipo |
+| [TOP](proyectos/top.md) | plataforma social de minijuegos | prototipo multijugador |
+| [UMBRAL · Reserva 07](proyectos/umbral.md) | videojuego de exploración 2.5d | prototipo para pc |
+| [Nokumii](proyectos/nokumii.md) | herramientas de autoría 3d | base de desarrollo |
+
+[Portfolio](https://alejobringas.com.ar/dev#proyectos) · [Código del portfolio](https://github.com/alejobringas/PortfolioAlejo.) · [Contacto](mailto:alejobringas1@gmail.com)
